@@ -1,5 +1,5 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="preload" href="envelope-lace.webp" as="image"><link rel="preload" href="miama.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="rings.webp"><title>Daria & Matvey · 28 июля 2027</title><link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="envelope.css"><body>
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="preload" href="envelope-lace.webp" as="image"><link rel="preload" href="miama.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="rings.webp"><title>Daria & Matvey · 28 июля 2027</title><link rel="stylesheet" href="style.css?v=18b">
+<link rel="stylesheet" href="envelope.css?v=18b"><body>
 <dialog class="envelope-intro" aria-labelledby="envelope-title">
     <div class="envelope-layout">
       <div class="envelope-composition">
@@ -66,7 +66,7 @@
 <div class="paper place"><img decoding="async" fetchpriority="low" class="wax" src="seal.webp" alt=""><h2>Место встречи</h2>
 <div class="caption">Банкетный зал</div><div class="place-name">«Кружево»</div>
 <p>Челябинск<br>ул. Академика Королёва, 3</p>
-<a class="btn" target="_blank" rel="noopener" href="https://yandex.ru/maps/org/kruzhevo/28810567104/">Смотреть на карте ↗</a></div></article>
+<a class="btn" target="_blank" rel="noopener" href="https://yandex.ru/maps/org/kruzhevo/28810567104/">Смотреть на карте</a></div></article>
 </section>
 <section class="dress"><article class="card"><div class="signet" aria-hidden="true"><img decoding="async" fetchpriority="low" src="seal.webp" alt=""></div><h2>Дресс-код</h2>
 <p>Будем очень признательны, если в своих нарядах вы поддержите палитру нашей свадьбы.</p>
@@ -125,12 +125,12 @@
     const animate = !reducedMotion.matches;
     if (animate) {
       envelope.classList.add("envelope-opening");
-      await waitForAnimation(flap, 1650);
+      await waitForAnimation(flap, 1100);
     }
     if (animate) {
       
       envelope.classList.add("envelope-exiting");
-      await waitForAnimation(envelope, 850);
+      await waitForAnimation(envelope, 560);
     }
     finishOpening();
   }
@@ -384,6 +384,7 @@ reduced.addEventListener('change',update)
 }
 </script>
 </html>
+
 
 
 

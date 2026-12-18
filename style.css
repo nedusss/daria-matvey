@@ -55,7 +55,7 @@ input{accent-color:#dbab98;width:19px;height:19px;margin-right:8px}
 input:not([type]),input[type=tel]{display:block;width:100%;height:44px;background:none;border:none;border-bottom:1px solid #fff9;color:white;font:inherit;margin-bottom:26px}
 input::placeholder{color:#dfbcc2}
 form .btn{width:100%}
-.fade{opacity:0;transform:translateY(25px);transition:1s}
+.fade{opacity:0;transform:translateY(16px);transition:opacity .55s ease-out,transform .6s ease-out}
 .show{opacity:1;transform:none}
 @keyframes appear{from{opacity:0;transform:translateY(18px)}}
 @keyframes bob{to{translate:0 7px}}
@@ -247,7 +247,7 @@ header{perspective:1050px;background:#380716}
 .velvet:after{content:'';background:url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h170v170H0z'/%3E%3C/svg%3E");opacity:.22;mix-blend-mode:soft-light}
 @keyframes drape{0%,100%{transform:scale(1.02)}33%{transform:scale(1.12,1.05) translate(-3%,2%) skewX(-4deg)}68%{transform:scale(1.09,1.13) translate(3%,-2%) skewX(3deg)}}
 @keyframes spot{0%,100%{background-position:center,100% 50%}50%{background-position:center,0 50%}}
-.cover{width:100%;position:relative;transform-style:preserve-3d;animation:orbit 24s ease-in-out infinite,arrive 2.4s cubic-bezier(.15,.7,.25,1) both;text-shadow:0 3px 14px #23000b80;height:100%;display:grid;grid-template-rows:33% 34% 33%;place-items:center}
+.cover{width:100%;position:relative;transform-style:preserve-3d;animation:orbit 24s ease-in-out infinite,arrive 1.45s cubic-bezier(.15,.7,.25,1) both;text-shadow:0 3px 14px #23000b80;height:100%;display:grid;grid-template-rows:33% 34% 33%;place-items:center}
 .jewel{width:clamp(115px,21svh,204px);aspect-ratio:42/25;margin:auto;transform:translateZ(32px);grid-area:1/1;align-self:end;margin:0 0 max(10svh,57px);filter:drop-shadow(0 8px 7px #18000a88)}
 #bands{width:100%;height:100%;display:block}
 
@@ -273,7 +273,7 @@ header.still *,header.still :before,header.still :after{animation-play-state:pau
 .love-mark{display:block;width:clamp(170px,49vw,260px);margin:clamp(62px,9vw,100px) auto 0;overflow:visible}
 .love-mark.show text{animation:appear 1s both}
 .love-mark.show text+text{animation-delay:.2s}
-.love-mark.show path{stroke-dasharray:1;animation:draw 2.4s .6s cubic-bezier(.42,0,.24,1) both}
+.love-mark.show path{stroke-dasharray:1;animation:draw 1.55s .25s cubic-bezier(.42,0,.24,1) both}
 #invite{padding-bottom:clamp(40px,6vw,75px)}
 .drapery{position:relative;isolation:isolate;overflow:clip;background:#380716}
 .drapery>.velvet{z-index:-1}
@@ -282,7 +282,7 @@ header.still *,header.still :before,header.still :after{animation-play-state:pau
 .signet{position:relative;width:90px;aspect-ratio:101/108;margin:0 auto;translate:0 -36%;filter:drop-shadow(1px 5px 4px #36031266)}
 .signet img,.signet:after{display:block;width:100%;clip-path:ellipse(42% 45% at 49% 49%)}
 .signet:after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 39%,#ffdec273 50%,transparent 61%) 100% 0/320% 100%;mix-blend-mode:screen}
-.card .signet.show{animation:pressWax 1.45s .18s both}
+.card .signet.show{animation:pressWax .98s .08s both}
 .card .signet.show:after{animation:waxLight 6s 1.5s ease-in-out infinite}
 @keyframes pressWax{0%{opacity:0;transform:perspective(500px) translateY(-42px) translateZ(100px) rotateX(56deg) rotate(-23deg)}65%{opacity:1;transform:scale(.94) rotate(3deg)}82%{transform:scale(1.04) rotate(-2deg)}100%{transform:none}}
 @keyframes waxLight{0%{background-position:100% 0}36%,100%{background-position:0 0}}
