@@ -161,7 +161,7 @@ html:has(.envelope-intro[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .envelope-intro{--script:Miama,cursive;--body-serif:Montserrat,sans-serif;background:radial-gradient(ellipse,#fffaf1,#f3e5d6)}
 .envelope-title{font-size:clamp(28px,8vw,47px);line-height:1.45}
 .envelope-front,.envelope-flap:before{filter:grayscale(1) sepia(1) saturate(5) hue-rotate(308deg) brightness(.54)}
-.envelope-seal{display:block;height:auto;background:url(gold-seal-cutout.webp) center/contain no-repeat}
+.envelope-seal{display:block;height:auto;}
 .envelope-prompt{border-color:currentColor;font-size:13px}
 .arrow-icon{width:17px;fill:none;stroke:currentColor;stroke-width:1.5}
 .envelope-intro[open]~header *,.envelope-intro[open]~header *::before,.envelope-intro[open]~header *::after{animation-play-state:paused!important}
